@@ -83,7 +83,7 @@ pip install pywin32 Pillow matplotlib numpy
 | 任何 `.doc`/`.pdf`/`.c` 作业成品 | 含个人学号姓名与成绩 |
 | `dbg_page.py` 一类本地调试脚本 | 硬编码了作者机器路径 |
 
-`D:\Skill\share\pack.py` 打包时已自动排除以上内容（`python share/pack.py`）。
+以上内容由仓库的 `.gitignore` 与 `git archive` 出包流程自动排除，无需手工挑拣。
 
 ## 6 验证装好了
 

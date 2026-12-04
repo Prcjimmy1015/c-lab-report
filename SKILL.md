@@ -43,7 +43,7 @@ description: 补全或重建长沙工业学院《C 语言实验（训）报告�
 3. 路径不同时：`setup.py --devcpp ... --gcc ...`，或设 `CLAB_DEVCPP` / `CLAB_GCC`，或手写 `config.json`。
 
 优先级：**环境变量 > `config.json` > 自动探测 > 内置默认值（作者机器路径）**。不加 `config.json` 时行为与旧版完全一致。
-分发不带 `config.json`、`__pycache__`、`_backup_*`、`work\`、作业成品；打包脚本 `D:\Skill\share\pack.py`，依赖与剔除清单见同目录 `INSTALL.md`。
+分发不带 `config.json`、`__pycache__`、`_backup_*`、`work\`、作业成品（由 `.gitignore` 保证）。出包用 `git archive --format=zip --prefix=c-lab-report/ -o <name>-vX.Y.Z.zip HEAD`，发布用 `gh release create`；依赖与剔除清单见同目录 `INSTALL.md`。
 
 ## 0.9 硬规则（违反即返工）
 
