@@ -12,6 +12,7 @@
 2. 判定目标路径：`<工作区>/.dsh/skills/c-lab-report/`。
 3. 复制本仓库**全部内容**到该路径，要求最终存在 `<工作区>/.dsh/skills/c-lab-report/SKILL.md`。
    - 若仓库目录名不是 `c-lab-report`（例如 GitHub 自动命名 `c-lab-report-main`），**改名为 `c-lab-report`**。
+   - 若源目录是 `git clone` 下来的，复制时**排除其中的 `.git` 目录**（它会把技能目录变成一个嵌套仓库，几 MB 且无用处）。
    - **不要多套一层**：`.../skills/c-lab-report/c-lab-report/SKILL.md` 是错的，DSH 扫不到。
 4. 告知用户：技能在本轮对话**不会**出现，下一轮才生效（这是 DSH 的扫描时机，不是装错）。
 5. 若用户需要多个工作区共用，问一句是否要 junction：`cmd /c mklink /J "<另一工作区>/.dsh/skills" "<本工作区>/.dsh/skills"`。
