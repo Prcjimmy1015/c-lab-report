@@ -24,7 +24,7 @@ AI 会读 [AGENTS.md](AGENTS.md) 并照做：复制到 `<工作区>\.dsh\skills\
 
 ### 方式 B：下载发行包（国内网络最稳）
 
-打开仓库的 [Releases](https://github.com/Prcjimmy1015/c-lab-report/releases) 页，下载 `c-lab-report-v1.0.0.zip`，解压后把目录**改名成 `c-lab-report`**（zip 里可能带 `-main` 后缀），放到工作区 `.dsh/skills/` 下。
+打开仓库的 [Releases](https://github.com/Prcjimmy1015/c-lab-report/releases) 页，下载最新的 `c-lab-report-v*.zip`，解压后把目录**改名成 `c-lab-report`**，放到工作区 `.dsh/skills/` 下。
 
 > GitHub 的 Code → Download ZIP 走 `codeload.github.com`，部分网络环境会失败；Releases 资产走另一条线路，更稳。
 
