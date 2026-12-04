@@ -1,0 +1,24 @@
+# 本地配置（含本机路径，不入库）
+config.json
+
+# 缓存与备份
+__pycache__/
+*.pyc
+*.pyo
+_backup_*/
+scripts/work/
+
+# 中间产物
+work/
+*.tmp
+
+# 作业成品（含学号姓名，绝不入库）
+*.doc
+*.docx
+*.pdf
+!references/**/*.docx
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
