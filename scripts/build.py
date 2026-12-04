@@ -20,10 +20,14 @@ def run(step, cmd, dry):
     print('\n== %s\n   %s' % (step, ' '.join('"%s"' % c if ' ' in c else c for c in cmd)))
     if dry:
         return 0
-    p = subprocess.run(cmd)
-    if p.returncode != 0:
-        print('   [失败] %s 返回 %d' % (step, p.returncode))
-    return p.returncode
+    pr = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    if pr.stdout:
+        print(pr.stdout.rstrip())
+    if pr.stderr:
+        print(pr.stderr.rstrip())
+    if pr.returncode != 0:
+        print('   [失败] %s 返回 %d' % (step, pr.returncode))
+    return pr.returncode
 
 
 def main():
